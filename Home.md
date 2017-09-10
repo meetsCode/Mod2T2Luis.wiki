@@ -12,3 +12,8 @@ Me entregan dos ficheros. En uno tenemos las instancias completas y en el otro t
 ## Mi planteamiento.
 Primero me gustaría poder hacer el ejercicio sin instancias defectuosas. ¿Seré capaz de completarlo con un resultado coherente? ¿Debo elegir al azar un método de análisis o realizar varios y quedarme con el que más me guste o exacto? ¿Debo fiarme de los datos que me entregan?
 Por último debo predecir los datos faltantes y con todos ellos volver a empezar.
+
+## Modo de programación
+Lo que haré será tener una "hoja en sucio". En ella me siento libre de realizar todas las pruebas de código que desee. No tengo que ir borrando mis ensayos sino que las líneas se van acumulado consecutivamente. Aquellas líneas que se consoliden para la correcta ejecución del ejercicio se pasan al documento 
+## Avance
+Primera aproximación: absorción de los datos
